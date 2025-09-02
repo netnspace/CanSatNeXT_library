@@ -7,9 +7,17 @@
 
 LSM6 imu;
 
+LSM6::sa0State imu_address = LSM6::sa0_low;
+
+
+void imuUseAlternativeAddress()
+{
+    imu_address = LSM6::sa0_high;
+}
+
 uint8_t initIMU()
 {
-    if (!imu.init(LSM6::device_DS33,LSM6::sa0_low))
+    if (!imu.init(LSM6::device_DS33, imu_address))
     {
         Serial.println("Failed to detect and initialize IMU!");
         return 1;

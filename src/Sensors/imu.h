@@ -9,6 +9,7 @@
 uint8_t readAcceleration(float &x, float &y, float &z);
 uint8_t readGyro(float &x, float &y, float &z);
 uint8_t initIMU();
+void imuUseAlternativeAddress();
 
 float readAccelX();
 float readAccelY();

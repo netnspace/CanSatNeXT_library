@@ -10,5 +10,6 @@
 float readPressure();
 float readTemperature();
 uint8_t initBaro(TwoWire *wire);
+void baroUseAlternativeAddress();
 
 #endif
